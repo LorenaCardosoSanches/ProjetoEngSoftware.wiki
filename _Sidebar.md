@@ -3,15 +3,18 @@
 
 ---
 
-> * [✦•·················• Home •·················•✦](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki)
+•┈••✦ [ Home ](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
 
 ---
 
-> * [〖 Desenvolvedores 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Desenvolvedores)
+⋆ ★ [〖 Desenvolvedores 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Desenvolvedores)★ ⋆
 
 ---
 
-> * [〖 Diagrama Geral 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio)
-> * [〖 Diagramas - Processos Envolvidos 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Processos-Envolvidos-no-Fluxo-das-Atividades-de-Neg%C3%B3cio)
+⋆ ★ [〖 Diagrama Geral 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio)★ ⋆
+
+⋆ ★ [〖 Diagramas - Processos Envolvidos 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Processos-Envolvidos-no-Fluxo-das-Atividades-de-Neg%C3%B3cio)★ ⋆
+
+---
 
 
