@@ -1,5 +1,13 @@
 ## ⋆.ೃ࿔:･ Tech Innovation ⋆.ೃ࿔:･
-**Marketplace dinâmico, para amantes de tecnologia e inovação!! 💻**
+**Marketplace dinâmico, para amantes de tecnologia e inovação!!**
+
+---
+
+* [✦•·················• Home •·················•✦](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki)
+
+---
+
+* [〖 Diagrama Geral 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio)
+* [〖 Diagramas - Processos Envolvidos 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Processos-Envolvidos-no-Fluxo-das-Atividades-de-Neg%C3%B3cio)
 
 
-> Descrição do App
