@@ -9,8 +9,7 @@
 
 > Vendedor: O processo de cadastro no aplicativo como vendedor (para realizar compras e vendas)
 
-![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
-
+![DiagramaCadastroUsurios](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/db700831-ca45-4119-a829-ee88c101b16a)
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
