@@ -3,7 +3,11 @@
 
 **Dê um UPGRADE na sua rotina!!!**
 
----
+
+
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
+
+
 
 •┈••✦ [ Home ](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
 
