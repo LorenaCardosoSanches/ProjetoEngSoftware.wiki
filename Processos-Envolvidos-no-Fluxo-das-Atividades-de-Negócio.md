@@ -1,10 +1,9 @@
-***
-
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
-
-***
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
 ## . . . ╰──╮ Cadastro do Usuário (Cliente / Vendedor) ╭──╯ . . . 
+
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
 
 > Cliente: O processo de cadastro no aplicativo como cliente (apenas para realizar compras)
 
@@ -12,11 +11,8 @@
 
 ![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
 
-***
 
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
-
-***
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
 ## . . . ╰──╮ Cadastro de Produtos no Aplicativo (Vendedor) ╭──╯ . . . 
 
@@ -24,11 +20,9 @@
 
 ![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
 
-***
 
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
-***
 
 ## . . . ╰──╮ Escolha dos Produtos para a Compra (Cliente) ╭──╯ . . . 
 
@@ -36,11 +30,9 @@
 
 ![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
 
-***
 
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
-***
 
 ## . . . ╰──╮ Realizar a Compra (Cliente) ╭──╯ . . . 
 
@@ -48,8 +40,4 @@
 
 > FOTO DO DIAGRAMA
 
-***
-
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
-
-***
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
