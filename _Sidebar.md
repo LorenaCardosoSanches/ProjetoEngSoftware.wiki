@@ -4,13 +4,13 @@
 **Dê um UPGRADE na sua rotina!!!**
 
 
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20(2).png)
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
 
 •┈••✦ [ Home ](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
 
 
-![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20(2).png)
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
 
 ⋆ ★ [〖 Desenvolvedores 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Desenvolvedores)★ ⋆
@@ -25,5 +25,4 @@
 
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
-
 
