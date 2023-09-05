@@ -1,3 +1,7 @@
+
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
+
 ## ⋆.ೃ࿔:･ Tech Innovation ⋆.ೃ࿔:･
 > Marketplace dinâmico, para amantes de tecnologia e inovação!!
 
