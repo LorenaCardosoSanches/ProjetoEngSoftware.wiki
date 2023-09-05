@@ -7,7 +7,7 @@
 
 > Demonstra o processo do negócio da forma mais geral:
 
-![Diagrama](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/111017622/55f8dfe9-f14a-4bcc-9a3f-2ee9cb678b7e)
+![Diagrama Geral](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/cb9d8e90-9cb5-45e2-81bc-06263e13f754)
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
