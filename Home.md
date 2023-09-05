@@ -10,3 +10,5 @@
 
 **Marketplace dinâmico, para amantes de tecnologia e inovação!! 💻**
 
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
