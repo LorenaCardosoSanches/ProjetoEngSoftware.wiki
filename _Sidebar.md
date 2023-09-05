@@ -11,7 +11,10 @@
 
 •┈••✦ [ Home ](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
 
----
+
+
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
+
 
 ⋆ ★ [〖 Desenvolvedores 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Desenvolvedores)★ ⋆
 
