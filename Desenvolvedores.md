@@ -1,4 +1,4 @@
-## Equipe
+## ┊     ┊     ✬     Equipe     ✬     ┊     ┊
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/dividers%20teste.png)
 
