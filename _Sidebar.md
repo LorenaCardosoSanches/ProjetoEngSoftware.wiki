@@ -1,5 +1,5 @@
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
 
 ## ⋆.ೃ࿔:･ Tech Innovation ⋆.ೃ࿔:･
