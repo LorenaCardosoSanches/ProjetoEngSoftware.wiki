@@ -1,14 +1,8 @@
-## . . . ╰──╮ Cadastro do Usuário (Cliente) ╭──╯ . . . 
+## . . . ╰──╮ Cadastro do Usuário (Cliente / Vendedor) ╭──╯ . . . 
 
-> O processo de cadastro no aplicativo como cliente (apenas para realizar compras)
+> Cliente: O processo de cadastro no aplicativo como cliente (apenas para realizar compras)
 
-> FOTO DO DIAGRAMA
-
-***
-
-## . . . ╰──╮ Cadastro do Usuário (Vendedor) ╭──╯ . . . 
-
-> O processo de cadastro no aplicativo como vendedor (apenas para realizar vendas)
+> Vendedor: O processo de cadastro no aplicativo como vendedor (para realizar compras e vendas)
 
 > FOTO DO DIAGRAMA
 
