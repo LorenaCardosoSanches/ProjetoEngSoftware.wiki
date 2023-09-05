@@ -11,7 +11,7 @@
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
 
-•┈••✦ [ Home ](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
+•┈••✦ [〖 Home 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki) ✦••┈•
 
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
