@@ -2,9 +2,6 @@
 
 ## . . . ╰──╮ Cadastro do Usuário (Cliente / Vendedor) ╭──╯ . . . 
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
-
-
 > Cliente: O processo de cadastro no aplicativo como cliente (apenas para realizar compras)
 
 > Vendedor: O processo de cadastro no aplicativo como vendedor (para realizar compras e vendas)
@@ -12,6 +9,8 @@
 ![DiagramaCadastroUsuario](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/9ce36faf-bb72-4e99-89a3-873db97039a0)
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
+
 
 ## . . . ╰──╮ Cadastro de Produtos no Aplicativo (Vendedor) ╭──╯ . . . 
 
