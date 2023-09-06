@@ -20,6 +20,11 @@
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
+## . . . ╰──╮ Seleção dos produtos e compra (Cliente) ╭──╯ . . . 
+
+> O processo do cliente selecionar os produtos que deseja comprar e realizar a compra.
+
+![CompraCliente](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/6362f21c-f8f0-4a07-8379-c0a38cbd2058)
 
 ## . . . ╰──╮ Preparação e Envio do Pedido (Vendedor) ╭──╯ . . . 
 
