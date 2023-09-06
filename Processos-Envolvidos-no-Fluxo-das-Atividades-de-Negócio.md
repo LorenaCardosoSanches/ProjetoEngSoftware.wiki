@@ -21,6 +21,16 @@
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
 
+## . . . ╰──╮ Preparação e Envio do Pedido (Vendedor) ╭──╯ . . . 
+
+> O processo de fazer a preparação e envio do pedido como vendedor
+
+![Preparação e Envio do Pedido](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/Diagrama%20Prepara%C3%A7%C3%A3o%20e%20Envio%20do%20Pedido.jpg)
+
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
+
+
 
 ## . . . ╰──╮ Confirmação do Pedido e Avaliação (Cliente) ╭──╯ . . . 
 
