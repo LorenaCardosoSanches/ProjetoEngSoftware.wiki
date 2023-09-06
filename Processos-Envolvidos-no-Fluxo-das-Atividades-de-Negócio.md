@@ -15,10 +15,9 @@
 
 ## . . . ╰──╮ Cadastro de Produtos no Aplicativo (Vendedor) ╭──╯ . . . 
 
-> O processo de fazer o cadastro de um anúncio de cada produto no aplicativo como vendedor (cadastro de produtos pare a venda)
+> O processo de fazer o cadastro de um anúncio de cada produto no aplicativo como vendedor (cadastro de produtos para a venda)
 
-![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
-
+![CadastroProdutos](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/e0583906-3e16-480d-b45b-d88d8817ffdd)
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
