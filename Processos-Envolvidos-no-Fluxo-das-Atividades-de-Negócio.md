@@ -22,20 +22,11 @@
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
 
-## . . . ╰──╮ Escolha dos Produtos para a Compra (Cliente) ╭──╯ . . . 
 
-> O processo de visualização e escolha dos produtos que tem interesse de comprar
+## . . . ╰──╮ Confirmação do Pedido e Avaliação (Cliente) ╭──╯ . . . 
 
-![Teste Img](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/teste%20diagramas.png)
+> O processo de confirmar o pedido e avaliar a compra
 
-
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
-
-
-## . . . ╰──╮ Realizar a Compra (Cliente) ╭──╯ . . . 
-
-> O processo de 
-
-> FOTO DO DIAGRAMA
+![Diagrama Confirmação do Pedido e Avaliação](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/Diagrama%20-%20Avalia%C3%A7%C3%A3o.jpg)
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
