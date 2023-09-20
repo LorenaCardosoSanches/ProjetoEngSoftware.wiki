@@ -30,3 +30,10 @@
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
+
+⋆ ★ [〖 Protótipos do App 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Prot%C3%B3tipos-%E2%80%90-Figma)★ ⋆
+
+
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
+
+
