@@ -2,7 +2,7 @@
 
 ## ◦•≫ Tela Inicial e Login ≪•◦
 
-<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/Tela%20de%20Carregamento%20_%20Logo.jpg" alt="Tela de Carregamento - Logo" width="300"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/Tela%20de%20Login.jpg" alt="Tela de Login" width="300">
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/Tela%20de%20Carregamento%20_%20Logo.jpg" alt="Tela de Carregamento - Logo" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/Tela%20de%20Login.jpg" alt="Tela de Login" width="250">
 
 
 
@@ -52,7 +52,7 @@
 
 ## ◦•≫ Tela de Vizualização e Realização de Compra ➢ Cliente ≪•◦
 
-
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/3%20-%20Home%20Visualiza%C3%A7%C3%A3o%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/4%20-%20Visualiza%C3%A7%C3%A3o%20de%20Produto%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/5%20-%20Visualiza%C3%A7%C3%A3o%20e%20Adicionar%20ao%20Carrinho%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/6%20-%20Visualiza%C3%A7%C3%A3o%20e%20Forma%20de%20Pagamento%20-_%20Cliente.jpg" alt="Tela de Pagamento" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/6.1%20-%20Visualiza%C3%A7%C3%A3o%20e%20Atualizar%20Endere%C3%A7o%20-_%20Cliente.jpg" alt="Tela de Compra Realizada" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/7%20-%20Visualiza%C3%A7%C3%A3o%20e%20Compra%20Realizada%20-_%20Cliente.jpg" alt="Tela de Pagamento" width="250">
 
 
 
