@@ -28,11 +28,36 @@
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
+
+
+
+
+
+
+
 ## ◦•≫ Tela de Cadastro ➢ Vendedor ≪•◦  
+
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2%20-%20Cadastro%20-_%201_3.jpg" alt="Tela de Cadastro - 1/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.2%20-%20Cadastro%20-_%20Vendedor%202_3.jpg" alt="Tela de Cadastro - 2/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.2%20-%20Cadastro%20-_%20Vendedor%203_3.jpg" alt="Tela de Cadastro - 3/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.2%20-%20Cadastro%20Efetivado%20-_%20Vendedor%20.jpg" alt="Tela de Cadastro Efetivado" width="250">
+
+
+
+
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
+
+
+
+
+
 ## ◦•≫ Tela de Vizualização e Realização de Compra ➢ Cliente ≪•◦
+
+
+
+
+
+
+
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
 
