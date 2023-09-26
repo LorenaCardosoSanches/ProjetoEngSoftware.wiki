@@ -1,4 +1,4 @@
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 ## ◦•≫ Tela Inicial e Login ≪•◦
 
@@ -10,7 +10,7 @@
 
 
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 
 
@@ -26,7 +26,7 @@
 
 
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 
 
@@ -43,7 +43,7 @@
 
 
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 
 
@@ -59,12 +59,29 @@
 
 
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 ## ◦•≫ Tela de Vizualização e Gerenciamento de Vendas ➢ Vendedor ≪•◦
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/8%20-%20Home%20e%20Gerenciador%20de%20Vendas%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/9%20-%20Cadastro%20de%20Produtos%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/10%20-%20Visualizar%20Nova%20Venda%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250">
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/10.1%20-%20Agendar%20Coleta%20do%20Pedido%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250">
 
-## ◦•≫ Tela de Acompanhamento de Pedido ➢ Cliente ≪•◦
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+
+
+
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
+
+
+
+
+
+## ◦•≫ Tela de Acompanhamento e Avaliação de Pedido ➢ Cliente ≪•◦
+
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/11%20-%20Visualiza%C3%A7%C3%A3o%20de%20Status%20de%20Entrega.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/11.1%20-%20Visualiza%C3%A7%C3%A3o%20de%20Status%20de%20Entrega.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/12%20-%20Avalia%C3%A7%C3%A3o%20do%20Produtos%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/12.1%20-%20Avalia%C3%A7%C3%A3o%20do%20Produtos%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250">
+
+
+
+
+
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
