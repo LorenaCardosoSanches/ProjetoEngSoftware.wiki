@@ -2,7 +2,7 @@
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/text%20divider.png)
 
 
-## ⋆.ೃ࿔:･ Tech Innovation ⋆.ೃ࿔:･
+## ⋆.ೃ࿔: Tech Innovation ⋆.ೃ࿔:
 > Marketplace dinâmico, para amantes de tecnologia e inovação!!
 
 **Dê um UPGRADE na sua rotina!!!**
