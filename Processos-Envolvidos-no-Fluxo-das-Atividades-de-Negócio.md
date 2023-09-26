@@ -1,4 +1,4 @@
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 ## . . . ╰──╮ Cadastro do Usuário (Cliente / Vendedor) ╭──╯ . . . 
 
@@ -8,7 +8,9 @@
 
 ![DiagramaCadastroUsuario](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/9ce36faf-bb72-4e99-89a3-873db97039a0)
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
+
+
 
 
 
@@ -18,7 +20,11 @@
 
 ![CadastroProdutos](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/e0583906-3e16-480d-b45b-d88d8817ffdd)
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
+
+
+
+
 
 ## . . . ╰──╮ Seleção dos produtos e compra (Cliente) ╭──╯ . . . 
 
@@ -32,7 +38,7 @@
 
 ![Preparação e Envio do Pedido](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/Diagrama%20Prepara%C3%A7%C3%A3o%20e%20Envio%20do%20Pedido.jpg)
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
 
 
@@ -43,4 +49,4 @@
 
 ![Diagrama Confirmação do Pedido e Avaliação](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/Diagrama%20-%20Avalia%C3%A7%C3%A3o.jpg)
 
-![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/page%20divider.png)
+![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
