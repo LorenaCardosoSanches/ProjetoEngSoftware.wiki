@@ -29,3 +29,9 @@
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
 
 
+⋆ ★ [〖 Diagrama - Casos de Uso 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Diagrama-%E2%80%90-Casos-de-Uso)★ ⋆
+
+
+![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
+
+
