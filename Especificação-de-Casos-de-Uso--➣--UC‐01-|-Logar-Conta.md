@@ -4,14 +4,11 @@
 <table>
   <thead>
     <tr>
+      <th>Identificação</th>
       <th colspan="2">UC-01 | Logar Conta</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Identificação</td>
-      <td>UC-01 – Logar Conta</td>
-    </tr>
     <tr>
       <td>Função</td>
       <td>Entrar na conta cadastrada no Site da Tech Innovation, assim podendo utilizar o Site.</td>
@@ -62,7 +59,6 @@
 ~~~
 4.1.  Se o usuário não tiver o E-mail cadastrado, uma mensagem de “E-mail não cadastrado” é exibida ele deve clicar no botão “Criar Conta” e realizar o cadastro no Site da Tech Innovation, (estendendo para "UC-08 - Realiza Cadastro").
 4.2.  Se as informações estiverem incorretas, uma mensagem de “Dados incorretos” é exibida e o usuário é convidado a tentar novamente, permanecendo na página de Login.
-
 ~~~
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
