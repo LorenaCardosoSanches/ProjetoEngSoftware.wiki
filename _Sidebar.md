@@ -35,21 +35,21 @@
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
 
 
-⋆ ★ [〖 Especificação Casos de Uso ➣ UC‐01 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso--%E2%9E%A3--UC%E2%80%9001-%7C-Logar-Conta)★ ⋆
+⋆ ★ [〖 Especificação Casos de Uso - UC‐01 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso--%E2%9E%A3--UC%E2%80%9001-%7C-Logar-Conta)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐02 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9002-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐02 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9002-%7C-COLOCAR-NOME)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐03 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9003-%7C-Compra-Produto)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐03 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9003-%7C-Compra-Produto)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐04 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9004-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐04 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9004-%7C-COLOCAR-NOME)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐05 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9005-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐05 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9005-%7C-COLOCAR-NOME)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐06 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9006-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐06 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9006-%7C-COLOCAR-NOME)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐07 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9007-%7C-Envia-Feedback)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐07 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9007-%7C-Envia-Feedback)★ ⋆
 
-⋆ ★ [〖 Especificação de Casos de Uso ➣ UC‐D8 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%90D8-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação de Casos de Uso - UC‐D8 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%90D8-%7C-COLOCAR-NOME)★ ⋆
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
 
