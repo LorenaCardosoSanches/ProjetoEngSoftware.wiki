@@ -4,14 +4,11 @@
 <table>
   <thead>
     <tr>
+      <th>Identificação</th>
       <th colspan="2">UC‐03 | Compra Produto</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Identificação</td>
-      <td>UC-03 – Compra Produto</td>
-    </tr>
     <tr>
       <td>Função</td>
       <td>Permitir que Clientes comprem produtos no Site da Tech Innovation</td>
@@ -54,6 +51,7 @@
 ## ✧˚ · . Fluxo Alternativo . · ˚✧
 
 ~~~
+
 ~~~
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
