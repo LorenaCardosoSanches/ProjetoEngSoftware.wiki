@@ -37,7 +37,7 @@
 
 ⋆ ★ [〖 Especificação Casos de Uso - UC‐01 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso--%E2%9E%A3--UC%E2%80%9001-%7C-Logar-Conta)★ ⋆
 
-⋆ ★ [〖 Especificação Casos de Uso - UC‐02 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9002-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação Casos de Uso - UC‐02 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9002-%7C-Cadastrar-Produto)★ ⋆
 
 ⋆ ★ [〖 Especificação Casos de Uso - UC‐03 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9003-%7C-Compra-Produto)★ ⋆
 
