@@ -41,6 +41,7 @@
 6.  Sistema – Enviar a notificação: ‘Agendamento realizado!’.
 7.  Ator – Acompanha o status da entrega.
 8.  Sistema – Notificar que a venda foi concluída.
+9.  Sistema - Descontar o valor da unidade de produtos disponíveis.
 ~~~
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
