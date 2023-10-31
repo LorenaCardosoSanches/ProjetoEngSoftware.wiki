@@ -45,7 +45,7 @@
 
 ⋆ ★ [〖 Especificação Casos de Uso - UC‐05 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9005-%7C-COLOCAR-NOME)★ ⋆
 
-⋆ ★ [〖 Especificação Casos de Uso - UC‐06 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9006-%7C-COLOCAR-NOME)★ ⋆
+⋆ ★ [〖 Especificação Casos de Uso - UC‐06 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9006-%7C-Gerencia-Venda)★ ⋆
 
 ⋆ ★ [〖 Especificação Casos de Uso - UC‐07 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%9007-%7C-Envia-Feedback)★ ⋆
 
