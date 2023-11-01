@@ -33,11 +33,12 @@
 ## ✧˚ · . Fluxo Principal . · ˚✧
 
 ~~~
-1.  O usuário acessa a página de Login do Site.
-2.  O sistema solicita os dados de acesso (E-mail e Senha).
-3.  O usuário insere o seu E-mail e a Senha.
-4.  O sistema verifica as credenciais.
-5.  O usuário é redirecionado para a página principal do Site, dependendo do tipo de conta (Cliente ou Vendedor) a página principal é diferente.
+1.  O sistema apresenta ao cliente toda a página de envio de pedido.
+2.  É mostrado ao Cliente que já sendo preparado para a entrega.
+3.  O Sistema dos Correios/Sedex se comunica com a plataforma e informa que o pedido saiu para entrega.
+4.  A plataforma mostra ao Cliente que o pedido já saiu para a entrega e está a caminho.
+5.  Quando o pedido é entregue o sistema dos Correio/Sedex atualiza o status do pedido para pedido entregue.
+6.  O cliente acessa a plataforma e confirma que recebeu a compra.
 ~~~
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
@@ -46,9 +47,7 @@
 ## ✧˚ · . Fluxo Alternativo . · ˚✧
 
 ~~~
-1.  Se o usuário esqueceu a senha, ele pode clicar em "Esqueceu a senha?" e solicita um link de redefinição de senha.
-2.  O sistema avisa que um link será enviado ao e-mail do usuário
-3.  Depois o usuário pode tentar realizar Login novamente.
+Sem Fluxo Alternativo
 ~~~
 
 
@@ -57,8 +56,9 @@
 ## ✧˚ · . Fluxo de Exceção . · ˚✧
 
 ~~~
-4.1.  Se o usuário não tiver o E-mail cadastrado, uma mensagem de “E-mail não cadastrado” é exibida ele deve clicar no botão “Criar Conta” e realizar o cadastro no Site da Tech Innovation, (estendendo para "UC-08 - Realiza Cadastro").
-4.2.  Se as informações estiverem incorretas, uma mensagem de “Dados incorretos” é exibida e o usuário é convidado a tentar novamente, permanecendo na página de Login.
+5.  Quando o pedido é entregue o sistema dos Correio/Sedex atualiza o status do pedido para pedido entregue.
+6.  O sistema notifica o Cliente pelo e-mail do Cliente e o pergunta se o pedido chegou até ele.
+7.  O Cliente acessa a plataforma e confirma que recebeu o pedido
 ~~~
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
