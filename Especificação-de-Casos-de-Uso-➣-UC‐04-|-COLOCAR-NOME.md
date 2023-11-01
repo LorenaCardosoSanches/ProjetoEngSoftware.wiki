@@ -5,7 +5,7 @@
   <thead>
     <tr>
       <th>Identificação</th>
-      <th colspan="2">UC-01 | Logar Conta</th>
+      <th colspan="2">UC-04 | Pagar Produto</th>
     </tr>
   </thead>
   <tbody>
