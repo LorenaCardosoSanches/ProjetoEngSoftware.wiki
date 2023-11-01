@@ -5,25 +5,25 @@
   <thead>
     <tr>
       <th>Identificação</th>
-      <th colspan="2">UC-01 | Logar Conta</th>
+      <th colspan="2">UC-05 | Acompanha Venda</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Função</td>
-      <td>Entrar na conta cadastrada no Site da Tech Innovation, assim podendo utilizar o Site.</td>
+      <td>Mostrar ao Cliente todas as etapas de envio do produto ao Cliente, tanto quando o pedido sai para a entrega até quando o pedido chega ao endereço do Cliente.</td>
     </tr>
     <tr>
       <td>Atores</td>
-      <td>Cliente, Vendedor</td>
+      <td>Cliente e Correio/Sedex</td>
     </tr>
     <tr>
       <td>Pré-condição</td>
-      <td>O usuário deve estar cadastrado no Site da Tech Innovation</td>
+      <td>Pedido confirmado e devidamente pago.</td>
     </tr>
     <tr>
       <td>Pós-condição</td>
-      <td>O usuário é autenticado no sistema e tem acesso à sua conta e ao Site da Tech Innovation</td>
+      <td>O Cliente é apresentado ao UC-07, onde o mesmo realiza o processo de realizar o feedback do seu produto.</td>
     </tr>
   </tbody>
 </table>
