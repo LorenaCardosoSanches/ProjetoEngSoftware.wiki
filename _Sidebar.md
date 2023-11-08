@@ -54,4 +54,4 @@
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
 
 
-⋆ ★ [〖 Especificação Casos de Uso - UC‐D8 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-%E2%9E%A3-UC%E2%80%90D8-%7C-Realiza-Cadastro)★ ⋆
+⋆ ★ [〖 Diagrama de Domínio 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Diagrama-de-Dom%C3%ADnio)★ ⋆
