@@ -53,3 +53,5 @@
 
 ![TEXT DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/text%20divider.png)
 
+
+⋆ ★ [〖 Diagrama de Domínio 〗](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/wiki/Diagrama-de-Dom%C3%ADnio)★ ⋆
