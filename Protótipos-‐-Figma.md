@@ -63,6 +63,7 @@
 
 ## ◦•≫ Tela de Vizualização e Gerenciamento de Vendas ➢ Vendedor ≪•◦
 
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/cef0cc5f-aa71-4a70-9b8c-a85f8de13091" alt="Home Vendedor" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/c5a371c1-415b-4a56-b16f-84a99aa63b29" alt="Cadastro de produto realizado" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/cdbb4fcc-4c23-4078-a535-672ed0cea168" alt="Menu Vendedor" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/8%20-%20Home%20e%20Gerenciador%20de%20Vendas%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/9%20-%20Cadastro%20de%20Produtos%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/10%20-%20Visualizar%20Nova%20Venda%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250">
