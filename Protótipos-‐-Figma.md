@@ -69,7 +69,10 @@
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/c5a371c1-415b-4a56-b16f-84a99aa63b29" alt="Cadastro de produto realizado" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/9d0c5e81-444a-4f83-904f-beeeecf5f45d" alt="Tela de Visualização" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/a82e6ec4-d4cc-4f89-ab8d-ea6cf3416805" alt="Tela de Visualização" width="250"> 
-<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/10.1%20-%20Agendar%20Coleta%20do%20Pedido%20-_%20Vendedor.jpg" alt="Tela de Visualização" width="250">
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/4d39660a-276a-4ac6-aba6-0f75e37f5247" alt="Tela de Visualização" width="250"> 
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/a5bed0c2-682b-4444-b4be-54584b389bf7" alt="Tela de Visualização" width="250"> 
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/19b09b98-9558-492f-b320-7fc8671436e5" alt="Tela de Visualização" width="250"> 
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/1c87b8aa-4d42-4301-b9ec-bb0caa65da25" alt="Tela de Visualização" width="250"> 
 
 
 
