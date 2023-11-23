@@ -18,7 +18,7 @@
 
 ## ◦•≫ Tela de Cadastro ➢ Cliente ≪•◦
 
-<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2%20-%20Cadastro%20-_%201_3.jpg" alt="Tela de Cadastro - 1/3" width="250"> ![image](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/121322893/f39920b0-c769-4f84-81ee-dd9385b2d54e) <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20-_%20Cliente%203_3.jpg" alt="Tela de Cadastro - 3/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20Efetivado%20-_%20Cliente%20.jpg" alt="Tela de Cadastro Efetivado" width="250">
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2%20-%20Cadastro%20-_%201_3.jpg" alt="Tela de Cadastro - 1/3" width="250"> ![image](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/121322893/f39920b0-c769-4f84-81ee-dd9385b2d54e) ![image](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/121322893/284bd252-84e3-4156-b307-9844c9f8315b) <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20Efetivado%20-_%20Cliente%20.jpg" alt="Tela de Cadastro Efetivado" width="250">
 
 
 
