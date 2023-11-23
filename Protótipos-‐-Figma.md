@@ -18,7 +18,7 @@
 
 ## ◦•≫ Tela de Cadastro ➢ Cliente ≪•◦
 
-<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2%20-%20Cadastro%20-_%201_3.jpg" alt="Tela de Cadastro - 1/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20-_%20Cliente%202_3.jpg" alt="Tela de Cadastro - 2/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20-_%20Cliente%203_3.jpg" alt="Tela de Cadastro - 3/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20Efetivado%20-_%20Cliente%20.jpg" alt="Tela de Cadastro Efetivado" width="250">
+<img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2%20-%20Cadastro%20-_%201_3.jpg" alt="Tela de Cadastro - 1/3" width="250"> ![image](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/121322893/f39920b0-c769-4f84-81ee-dd9385b2d54e) <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20-_%20Cliente%203_3.jpg" alt="Tela de Cadastro - 3/3" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/2.1%20-%20Cadastro%20Efetivado%20-_%20Cliente%20.jpg" alt="Tela de Cadastro Efetivado" width="250">
 
 
 
@@ -50,7 +50,7 @@
 
 
 
-## ◦•≫ Tela de Vizualização e Realização de Compra ➢ Cliente ≪•◦
+## ◦•≫ Tela de Visualização e Realização de Compra ➢ Cliente ≪•◦
 
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/3%20-%20Home%20Visualiza%C3%A7%C3%A3o%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/4%20-%20Visualiza%C3%A7%C3%A3o%20de%20Produto%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/5%20-%20Visualiza%C3%A7%C3%A3o%20e%20Adicionar%20ao%20Carrinho%20-_%20Cliente.jpg" alt="Tela de Visualização" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/6%20-%20Visualiza%C3%A7%C3%A3o%20e%20Forma%20de%20Pagamento%20-_%20Cliente.jpg" alt="Tela de Pagamento" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/6.1%20-%20Visualiza%C3%A7%C3%A3o%20e%20Atualizar%20Endere%C3%A7o%20-_%20Cliente.jpg" alt="Tela de Compra Realizada" width="250"> <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Prot%C3%B3tipos/7%20-%20Visualiza%C3%A7%C3%A3o%20e%20Compra%20Realizada%20-_%20Cliente.jpg" alt="Tela de Pagamento" width="250">
 
@@ -61,7 +61,7 @@
 
 ![PAGE DIVIDER](https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/blob/main/img/Logo%20e%20Decora%C3%A7%C3%B5es/page%20divider.png)
 
-## ◦•≫ Tela de Vizualização e Gerenciamento de Vendas ➢ Vendedor ≪•◦
+## ◦•≫ Tela de Visualização e Gerenciamento de Vendas ➢ Vendedor ≪•◦
 
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/cef0cc5f-aa71-4a70-9b8c-a85f8de13091" alt="Home Vendedor" width="250">
 <img src="https://github.com/LorenaCardosoSanches/ProjetoEngSoftware/assets/105575026/cdbb4fcc-4c23-4078-a535-672ed0cea168" alt="Menu Vendedor" width="250">
